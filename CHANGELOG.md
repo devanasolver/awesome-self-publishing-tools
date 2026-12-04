@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add Kit Perfect-bound Cover Spread under Design.
 - New banner with logos, CTA, badges and follow buttons.
 
 ## 2026-10-17

@@ -324,6 +324,15 @@
     "price_checked": "2026-10-17"
   },
   {
+    "category": "design",
+    "name": "Kit Perfect-bound Cover Spread (by the maintainer)",
+    "url": "https://kit.chcbz.net/tools/perfect-bind-cover-spine/",
+    "price": "free",
+    "price_note": "Free browser calculation and binder-review download, per the tool's own page.",
+    "description": "Compares a paperback spine estimate with the binder's specified width and exports a review note, not a print-ready cover template.",
+    "price_checked": "2026-12-04"
+  },
+  {
     "category": "oss",
     "name": "audiblez",
     "url": "https://github.com/santinic/audiblez",

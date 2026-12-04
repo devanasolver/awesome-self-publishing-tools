@@ -78,6 +78,7 @@ Design tools for covers, mockups and promo images.
 
 - [Affinity](https://www.affinity.studio/) `free` - Design apps for covers and interior graphics. **Price:** Free for individuals (per their page).
 - [BookBrush](https://bookbrush.com/pricing/) `freemium` - Makes book mockups, ads and social images. **Price:** Free plan exists. Paid plans listed from $8.25/month billed yearly ($99).
+- [Kit Perfect-bound Cover Spread (by the maintainer)](https://kit.chcbz.net/tools/perfect-bind-cover-spine/) `free` - Compares a paperback spine estimate with the binder's specified width and exports a review note, not a print-ready cover template. **Price:** Free browser calculation and binder-review download, per the tool's own page.
 
 ## Distribution, print and ISBNs
 
