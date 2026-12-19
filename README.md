@@ -70,6 +70,7 @@ Turn a manuscript into ebook and print-ready files, and check them.
 - [Kindle Previewer](https://kdp.amazon.com/en_US/help/topic/G202131170) `free` - Shows how your ebook will look on Kindle devices before you publish. **Price:** Free desktop app from Amazon.
 - [Pandoc](https://pandoc.org/) `free` - Converts between document formats, such as Markdown to EPUB. Command line. **Price:** Free and open source (GPL-2.0).
 - [Sigil](https://sigil-ebook.com/) `free` - EPUB editor for fixing the code of your ebook by hand. **Price:** Free and open source (GPL-3.0).
+- [TrimGuard KDP (by the author)](https://trimguard.deepfundai.com/) `freemium` - Browser-local Amazon KDP paperback interior PDF preflight and lossless Form XObject auto-fixer for 3-side bleed, mirrored gutters, and Live Element Margin errors (zero uploads, zero crop marks; separate 300 DPI cover spine PNG template, not a cover PDF editor). Independent tool, not affiliated with Amazon KDP. **Price:** Free full-book local preflight, free 5-page fixed interior PDF export, and free 300 DPI cover spine reference PNG template; optional full-book interior export is $9.90 one-time for 3 unique books (browser local storage) or $29.00 lifetime, per the pricing modal checked on 2026-12-19.
 - [Vellum](https://vellum.pub/) `paid` - Makes polished ebook and print files from a manuscript. Runs on macOS only. **Price:** Vellum Ebooks $199.99, Vellum Press $249.99, one-time. Upgrade between them $69.99 (Vellum store and help). Mac only.
 
 ## Covers and graphics

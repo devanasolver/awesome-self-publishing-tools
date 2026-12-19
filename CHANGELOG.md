@@ -9,3 +9,4 @@
 - First version: 37 tools in 10 categories.
 - Every price read from the tool's own page on this date.
 - Weekly GitHub Action: link check and stale-price report.
+- 2026-12-19: Added TrimGuard KDP (by the author) under format tools.
