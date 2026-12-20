@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add BookTemplatesPro to Formatting and ebook files (price checked 2026-12-21).
+
 - New banner with logos, CTA, badges and follow buttons.
 
 ## 2026-10-17

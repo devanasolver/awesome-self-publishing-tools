@@ -66,6 +66,7 @@ Tools that catch errors and make text clearer. They do not replace a human edito
 
 Turn a manuscript into ebook and print-ready files, and check them.
 
+- [BookTemplatesPro](https://www.booktemplatespro.com/) `paid` - Editable LaTeX templates for print book interiors and wraparound paperback covers, aimed at Amazon KDP paperbacks; includes an AI-assistant prompt for typesetting a manuscript. **Price:** $29 one-time per template, per their catalog page; a free KDP spine and gutter calculator is on the site. A LaTeX setup (XeLaTeX or LuaLaTeX) is required to compile.
 - [Calibre](https://calibre-ebook.com/) `free` - Ebook manager and converter. Handy for checking and converting ebook files. **Price:** Free and open source (GPL-3.0).
 - [Kindle Previewer](https://kdp.amazon.com/en_US/help/topic/G202131170) `free` - Shows how your ebook will look on Kindle devices before you publish. **Price:** Free desktop app from Amazon.
 - [Pandoc](https://pandoc.org/) `free` - Converts between document formats, such as Markdown to EPUB. Command line. **Price:** Free and open source (GPL-2.0).
