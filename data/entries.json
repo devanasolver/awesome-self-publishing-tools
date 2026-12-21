@@ -297,6 +297,15 @@
     "price_checked": "2026-10-17"
   },
   {
+    "category": "market",
+    "name": "Cotton (by the author)",
+    "url": "https://www.heycotton.app/for/newsletter-writers",
+    "price": "freemium",
+    "price_note": "1,000 free credits to start, no card. Paid plans from $15/month (per their page).",
+    "description": "Chrome extension for newsletter writers: one daily edition of everything you follow, quotes kept with their links, and the issue drafted for you to send.",
+    "price_checked": "2026-12-21"
+  },
+  {
     "category": "direct",
     "name": "BookFolio (by the maintainer)",
     "url": "https://bookfolio-demo.pages.dev/guide",
