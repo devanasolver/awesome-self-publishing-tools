@@ -54,6 +54,15 @@
     "price_checked": "2026-10-17"
   },
   {
+    "category": "write",
+    "name": "Quarry (by the author)",
+    "url": "https://thestoryshack.com/writer/novel-writing-software/",
+    "price": "freemium",
+    "price_note": "Free drafting, chapter goals and Word export. Premium costs US$5/month or US$25/year per the official novel writing page.",
+    "description": "Organize a book into chapters and scenes with character profiles beside the draft.",
+    "price_checked": "2026-12-21"
+  },
+  {
     "category": "edit",
     "name": "ProWritingAid",
     "url": "https://prowritingaid.com/pricing",
