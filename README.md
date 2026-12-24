@@ -53,6 +53,7 @@ Where the manuscript gets written.
 - [Reedsy Studio](https://reedsy.com/studio) `freemium` - Free online book editor that exports ebook and print files. **Price:** Core writing and formatting are free. Premium plans start at $4.99/month for extras like outlining and writing stats.
 - [Scrivener](https://www.literatureandlatte.com/scrivener/overview) `paid` - Long-form writing app with a binder, corkboard and compile tool for books. **Price:** $59.99 for macOS or Windows (Literature & Latte pricing page). One licence per platform.
 - [Sudowrite](https://sudowrite.com/pricing) `paid` - AI writing assistant for fiction. You stay in control of the text. **Price:** Paid plans listed from $10 (see page for billing period). Free trial offered.
+- [Travaia Studio](https://studio.travaia.co/) `freemium` - Workspace for writing, designing and publishing documents and ebooks, with editorial and publishing templates. **Price:** Every Travaia feature is free to use; manual building and editing are free. Credits are only needed for paid AI use; no mandatory subscription (their pricing page).
 
 ## Editing and proofreading
 
