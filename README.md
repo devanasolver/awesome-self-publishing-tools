@@ -114,6 +114,7 @@ Get advance readers, deliver files to readers, run promotions.
 - [BookBub Partners](https://partners.bookbub.com/) `paid` - Promotions and ads aimed at BookBub's readers. **Price:** Featured Deals are a flat fee set by price, category and region. BookBub Ads use a CPM auction (BookBub help page).
 - [BookFunnel](https://bookfunnel.com/pricing/) `paid` - Delivers ebooks and audiobooks to readers, for reader magnets and ARCs. **Price:** Paid plans, with the lowest listed at $30/year (BookFunnel pricing page).
 - [Booksprout](https://booksprout.co/pricing) `freemium` - Finds advance readers to review your book. **Price:** Free plan to start building a review team. Paid plans listed from $9/month. Reviewers are always free.
+- [GetBookReviews (by the author)](https://getbookreviews.org/) `freemium` - Authors list a book and offer free copies to readers, who may leave honest, voluntary reviews. **Price:** Listing a book and offering free copies is free (per their site). Optional paid placements (homepage carousel, sponsored row, category spotlights) are described on their advertise page.
 - [StoryOrigin](https://storyoriginapp.com/pricing) `freemium` - Newsletter swaps, reader magnets and promos for authors. **Price:** Upgrade is $100/year per account (StoryOrigin page).
 
 ## Author websites and direct sales

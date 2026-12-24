@@ -262,6 +262,15 @@
   },
   {
     "category": "market",
+    "name": "GetBookReviews (by the author)",
+    "url": "https://getbookreviews.org/",
+    "price": "freemium",
+    "price_note": "Listing a book and offering free copies is free (per their site). Optional paid placements (homepage carousel, sponsored row, category spotlights) are described on their advertise page.",
+    "description": "Authors list a book and offer free copies to readers, who may leave honest, voluntary reviews.",
+    "price_checked": "2026-12-24"
+  },
+  {
+    "category": "market",
     "name": "BookFunnel",
     "url": "https://bookfunnel.com/pricing/",
     "price": "paid",

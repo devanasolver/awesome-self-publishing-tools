@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added GetBookReviews (by the author) to Marketing, reviews and reader delivery.
 - New banner with logos, CTA, badges and follow buttons.
 
 ## 2026-10-17
