@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added Travaia Studio (write).
 - New banner with logos, CTA, badges and follow buttons.
 
 ## 2026-10-17
