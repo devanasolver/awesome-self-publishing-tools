@@ -54,6 +54,15 @@
     "price_checked": "2026-10-17"
   },
   {
+    "category": "write",
+    "name": "Bookpressly (by the author)",
+    "url": "https://bookpressly.com/",
+    "price": "freemium",
+    "price_note": "First book is free to make and read, with a preview mark on the files. Clean files for one book cost $9 or $19 once; plans from $25/month (per their pricing page).",
+    "description": "Makes a full book from one sentence or your own text, with a print interior, a cover and an EPUB for KDP.",
+    "price_checked": "2026-12-24"
+  },
+  {
     "category": "edit",
     "name": "ProWritingAid",
     "url": "https://prowritingaid.com/pricing",

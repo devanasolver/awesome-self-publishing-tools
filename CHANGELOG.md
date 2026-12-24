@@ -3,6 +3,7 @@
 ## Unreleased
 
 - New banner with logos, CTA, badges and follow buttons.
+- Added Bookpressly (writing and planning), submitted by its author.
 
 ## 2026-10-17
 

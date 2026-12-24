@@ -48,6 +48,7 @@ Prices were read from each tool's own page on **2026-10-17** and change often. C
 Where the manuscript gets written.
 
 - [Atticus](https://www.atticus.io/) `paid` - Writing and book formatting in one app, for ebooks and print. **Price:** $147 one-time, includes future updates (per their page).
+- [Bookpressly (by the author)](https://bookpressly.com/) `freemium` - Makes a full book from one sentence or your own text, with a print interior, a cover and an EPUB for KDP. **Price:** First book is free to make and read, with a preview mark on the files. Clean files for one book cost $9 or $19 once; plans from $25/month (per their pricing page).
 - [Dabble](https://www.dabblewriter.com/pricing) `paid` - Novel-writing app with plot grid, goals and cloud sync. **Price:** $19/month (Writer) or $29/month (Author); $699 lifetime Author access. 14-day free trial.
 - [Novelcrafter](https://www.novelcrafter.com/pricing) `paid` - Planning and writing tool for novelists, with optional AI features. **Price:** No free plan. 21-day free trial. See page for plan prices.
 - [Reedsy Studio](https://reedsy.com/studio) `freemium` - Free online book editor that exports ebook and print files. **Price:** Core writing and formatting are free. Premium plans start at $4.99/month for extras like outlining and writing stats.
