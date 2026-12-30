@@ -1,6 +1,15 @@
 [
   {
     "category": "write",
+    "name": "Build Book (by the author)",
+    "url": "https://buildbook.press/",
+    "price": "freemium",
+    "price_note": "Free plan: 1 book with up to 4 AI images and unlimited puzzle and custom pages. Starter $9.99/month, per their pricing page.",
+    "description": "Creates Amazon KDP colouring, puzzle, activity and picture books and exports interior PDFs, full-wrap covers and EPUBs.",
+    "price_checked": "2026-12-30"
+  },
+  {
+    "category": "write",
     "name": "Atticus",
     "url": "https://www.atticus.io/",
     "price": "paid",
