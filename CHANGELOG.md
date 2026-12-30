@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added Build Book to writing and planning.
 - New banner with logos, CTA, badges and follow buttons.
 
 ## 2026-10-17
